@@ -12,7 +12,6 @@ Soy un estudiante de Ingeniería en Computación en la Escuela Superior Politéc
 A lo largo de mi formación he adquirido conocimientos en fundamentos de computación, programación orientada a objetos, estructuras de datos, bases de datos, desarrollo de software y diseño de interfaces UX/UI.
 He trabajado con Java, R y Figma en proyectos académicos, además de explorar Python de manera autónoma fuera de la universidad.
 Me apasiona aprender nuevas tecnologías y aplicar mis conocimientos para resolver problemas reales. Actualmente estoy ampliando mis habilidades en desarrollo web y backend, con interés en seguir explorando áreas como ciencia de datos, inteligencia artificial y desarrollo de aplicaciones.
-.
 
 
 ## Tecnologías y herramientas
